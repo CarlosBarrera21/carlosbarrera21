@@ -1,5 +1,10 @@
 <h1 align="center">Hi 👋, I'm Carlos Barrera</h1>
-<h3 align="center">Full-Stack Developer | Java · React · MySQL | Colombia 🇨🇴</h3>
+<h3 align="center">Full-Stack Developer | Java · React · MySQL · AWS · Docker  | Colombia 🇨🇴</h3>
+<p align="center">
+  Systems Engineering student and Junior Full-Stack Developer focused on building
+  scalable web applications with Java, Spring Boot, React, and MySQL.
+  Interested in backend architecture, REST APIs, Docker, DevOps, and applied AI.
+</p>
 
 - 📫 How to reach me **carlos.barrera.cadena@gmail.com**
 
